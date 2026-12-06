@@ -8,7 +8,7 @@ export default function NavBar() {
   console.log(session);
   return (
     <nav className="flex justify-between p-4">
-      <h1>Session expires {session?.expires}</h1>
+      <h1>Gaming Store</h1>
       <Link href="/">Home</Link>
       <Link href="/user">User Info</Link>
       <Link href="/funny">Funny GIF</Link>
