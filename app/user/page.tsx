@@ -1,4 +1,4 @@
-"use client";
+//"use client";
 //import { getToken } from "next-auth/jwt";
 //to access the session in a client component we use useSession
 import { useSession } from "next-auth/react";
