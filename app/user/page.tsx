@@ -1,5 +1,5 @@
 "use client";
-import { getToken } from "next-auth/jwt";
+//import { getToken } from "next-auth/jwt";
 //to access the session in a client component we use useSession
 import { useSession } from "next-auth/react";
 //we can also redirect to a different page if the user is not signed in
@@ -14,9 +14,6 @@ export default function UserInfo() {
     <div>
       <h1>Client component</h1>
       <h2>User Info</h2>
-      <h3>User: {session?.user?.name}</h3>
-      <p>Email: {session?.user?.email}</p>
-      <img src={session?.user?.image ?? ""} alt="User Avatar" />
     </div>
   );
 }
