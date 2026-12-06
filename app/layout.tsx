@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { getServerSession } from "next-auth";
+//import { getServerSession } from "next-auth";
 import SessionProvider from "./components/SessionProvider";
 import NavBar from "./components/NavBar";
 
@@ -27,13 +27,13 @@ export default async function RootLayout({
 }>) {
   //here we are getting the session from the server
   //this can be used in any server component
-  const session = await getServerSession();
+  //const session = await getServerSession();
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <SessionProvider session={session}>
+        <SessionProvider>
           <NavBar />
           <main className="container mx-auto px-4 py-8">{children}</main>
         </SessionProvider>
