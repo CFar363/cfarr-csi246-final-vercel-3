@@ -10,7 +10,7 @@ export default function NavBar() {
     <nav className="flex justify-between p-4">
       <h1>Gaming Store</h1>
       <Link href="/">Home</Link>
-      <Link href="/user">User</Link>
+      <Link href="/Account">Account</Link>
       <Link href="/funny">Funny GIF</Link>
       <Link href="/GameManager">Game Manager</Link>
       {session ? (

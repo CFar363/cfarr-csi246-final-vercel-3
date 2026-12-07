@@ -2,6 +2,7 @@ import clsx from "clsx";
 import { connection } from "next/server";
 import { lusitana } from "@/app/ui/fonts";
 import { fetchGames } from "@/app/lib/data";
+import { Button } from "@/app/ui/button";
 export default async function AllGames() {
   await connection();
 
@@ -35,6 +36,9 @@ export default async function AllGames() {
                     </p>
                     <p className="hidden text-sm text-gray-500 sm:block">
                       {game.publisher}
+                    </p>
+                    <p>
+                      <Button type="submit">Purchase</Button>
                     </p>
                   </div>
                 </div>

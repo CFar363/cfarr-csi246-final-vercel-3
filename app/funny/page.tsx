@@ -11,12 +11,9 @@ export default async function Funny() {
   if (!session) {
     redirect("/api/auth/signin");
   }
-  const user = session?.user;
+
   return (
     <div>
-      <h1>Server component</h1>
-      <h2 className="text-3xl">Hello {user?.name}</h2>
-      <h3>Parrot dance party.</h3>
       <img src="/parrot_dance.gif" alt="Parrot dance" width="400" />
     </div>
   );
