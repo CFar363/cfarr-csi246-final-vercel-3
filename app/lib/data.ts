@@ -68,3 +68,21 @@ export async function fetchFilteredGames(query: string, currentPage: number) {
     throw new Error("Failed to fetch games.");
   }
 }
+
+export async function fetchGameById(id: string) {
+  try {
+    const data = await sql<Game[]>`
+      SELECT
+        games.id,
+        games.genre,
+        games.publisher
+      FROM games
+      WHERE games.id = ${id};
+    `;
+
+    return data[0];
+  } catch (error) {
+    console.error("Database Error:", error);
+    throw new Error("Failed to fetch game.");
+  }
+}

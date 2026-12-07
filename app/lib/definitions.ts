@@ -4,3 +4,8 @@ export type Game = {
   genre: string;
   publisher: string;
 };
+
+export type GameField = {
+  id: string;
+  name: string;
+};
