@@ -6,7 +6,7 @@ import { fetchGames } from "./lib/data";
 export const instant = false;
 
 export default async function Home() {
-  const allGames = await fetchGames();
+  // const allGames = await fetchGames();
   return (
     <main>
       <h1 className={`${lusitana.className} mb-4 text-xl md:text-2xl`}>
