@@ -28,7 +28,7 @@ export default async function PurchasePage(props: {
   return (
     <main>
       <h1 className={`${lusitana.className} mb-4 text-xl md:text-2xl`}>
-        You purchased ${game.name}
+        You purchased {game.name}
       </h1>
       <div className="flex items-center">
         <div className="min-w-0">
