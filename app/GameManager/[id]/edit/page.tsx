@@ -22,7 +22,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
 
   const params = await props.params;
   const id = params.id;
-  const [game, games] = await Promise.all([fetchGameById(id), fetchGames()]);
+  const [game] = await Promise.all([fetchGameById(id), fetchGames()]);
 
   if (!game) {
     notFound();
