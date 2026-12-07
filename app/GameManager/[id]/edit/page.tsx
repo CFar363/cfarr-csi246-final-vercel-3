@@ -41,6 +41,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
         ]}
       />
       <Form game={game} />
+      {/* <Form key={`${game.name}|${game.genre}|${game.publisher}`} game={game} /> */}
     </main>
   );
 }
