@@ -37,10 +37,12 @@ export default async function AllGames() {
                     <p className="hidden text-sm text-gray-500 sm:block">
                       {game.publisher}
                     </p>
-                    <p>
-                      <Button type="submit">Purchase</Button>
-                    </p>
                   </div>
+                  <p>
+                    <Button type="submit" className="shrink-0">
+                      Purchase
+                    </Button>
+                  </p>
                 </div>
               </div>
             );
