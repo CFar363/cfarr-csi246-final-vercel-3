@@ -74,6 +74,7 @@ export async function fetchGameById(id: string) {
     const data = await sql<Game[]>`
       SELECT
         games.id,
+        games.name,
         games.genre,
         games.publisher
       FROM games
