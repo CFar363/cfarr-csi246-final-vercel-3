@@ -101,8 +101,8 @@ export async function updateGame(
 }
 
 export async function deleteGame(id: string) {
-  //await sql`DELETE FROM games WHERE id = ${id}`;
-  throw new Error("Failed to Delete Game");
+  await sql`DELETE FROM games WHERE id = ${id}`;
+  //throw new Error("Failed to Delete Game");
 
   revalidatePath("/GameManager");
   redirect("/GameManager");
