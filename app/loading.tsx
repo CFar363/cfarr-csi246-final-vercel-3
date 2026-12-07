@@ -1,5 +1,5 @@
-import { GamesTableSkeleton } from "@/app/ui/skeletons";
+import { LiteGamesTableSkeleton } from "@/app/ui/skeletons";
 
 export default function Loading() {
-  return <GamesTableSkeleton />;
+  return <LiteGamesTableSkeleton />;
 }
