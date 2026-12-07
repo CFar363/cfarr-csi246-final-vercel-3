@@ -21,9 +21,9 @@ export default function EditGameForm({ game }: { game: Game }) {
     <form action={formAction}>
       <div className="rounded-md bg-gray-50 p-4 md:p-6">
         {/* game Name */}
-        {/* <div className="mb-4">
-          
-        </div> */}
+        <div className="mb-4">
+          <input type="hidden" name="name" value={game.name} />
+        </div>
 
         {/* genre */}
         <div className="mb-4">
