@@ -38,11 +38,6 @@ export default async function AllGames() {
                       {game.publisher}
                     </p>
                   </div>
-                  <p>
-                    <Button type="submit" className="shrink-0">
-                      Purchase
-                    </Button>
-                  </p>
                 </div>
               </div>
             );
