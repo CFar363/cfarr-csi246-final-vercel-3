@@ -8,6 +8,9 @@ import { Suspense } from "react";
 import { fetchGamesPages } from "@/app/lib/data";
 import { Metadata } from "next";
 
+import { getServerSession } from "next-auth";
+import { redirect } from "next/navigation";
+
 export const metadata: Metadata = {
   title: "Games",
 };
@@ -18,6 +21,13 @@ export default async function Page(props: {
     page?: string;
   }>;
 }) {
+  //get the session
+  //this can be used in any server component
+  const session = await getServerSession();
+  if (!session) {
+    redirect("/api/auth/signin");
+  }
+
   const searchParams = await props.searchParams;
   const query = searchParams?.query || "";
   const currentPage = Number(searchParams?.page) || 1;
