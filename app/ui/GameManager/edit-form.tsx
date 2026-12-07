@@ -27,7 +27,7 @@ export default function EditGameForm({ game }: { game: Game }) {
 
         {/* genre */}
         <div className="mb-4">
-          <label htmlFor="amount" className="mb-2 block text-sm font-medium">
+          <label htmlFor="genre" className="mb-2 block text-sm font-medium">
             Choose genre
           </label>
           <div className="relative mt-2 rounded-md">
@@ -47,7 +47,7 @@ export default function EditGameForm({ game }: { game: Game }) {
 
         {/* publisher */}
         <div className="mb-4">
-          <label htmlFor="amount" className="mb-2 block text-sm font-medium">
+          <label htmlFor="publisher" className="mb-2 block text-sm font-medium">
             Choose publisher
           </label>
           <div className="relative mt-2 rounded-md">
